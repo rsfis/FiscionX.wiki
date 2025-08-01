@@ -4,7 +4,7 @@ FiscionX is a modern, modular 3D framework built in C++ with OpenGL, designed fo
 
 FiscionX was born from a simple idea: to give developers complete creative freedom without sacrificing performance or control. Whether you're crafting immersive games, real-time visualizations, or experimental simulations, FiscionX gives you the tools to turn ideas into reality — fast, flexible, and fully open. Build not just with code, but with purpose. _Push the pixels. Break the limits_.
 
-_Behind every system lies a pattern. Behind every pattern, a choice. Technology is just the medium — what defines it is how boldly we use it._
+_"Behind every system lies a pattern. Behind every pattern, a choice. Technology is just the medium — what defines it is how boldly we use it."_
 
 ## Summary
 - [1. Introduction](#1-introduction)
