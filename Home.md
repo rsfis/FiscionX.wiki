@@ -8,7 +8,7 @@ _"Behind every system lies a pattern. Behind every pattern, a choice. Technology
 
 ## Summary
 - [1. Introduction](#1-introduction)
-- [2. Features and How It Works](#2-features-and-how-it-works)
+- [2. Features and How It Works](#2-features-&-how-it-works)
 - [3. Installing](#3-installing)
 - [4. Creating a Window](#4-creating-a-window)
 - [5. Models](#5-models)
