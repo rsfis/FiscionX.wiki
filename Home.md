@@ -8,12 +8,12 @@ _"Behind every system lies a pattern. Behind every pattern, a choice. Technology
 
 ## Summary
 - [1. Introduction](#1-introduction)
-- [2. Features and How It Works](#2-features-&-how-it-works)
-- [3. Installing](#3-installing)
-- [4. Creating a Window](#4-creating-a-window)
-- [5. Models](#5-models)
-- [6. Sound](#6-sound)
-- [7. UI](#7-ui)
-- [8. Conclusion](#8-conclusion)
+- [2. Features and How It Works](Features#2-features-&-how-it-works)
+- [3. Installing](Installing#3-installing)
+- [4. Creating a Window](CreatingWindow#4-creating-a-window)
+- [5. Models](Model#5-models)
+- [6. Sound](Sound#6-sound)
+- [7. UI](UI#7-ui)
+- [8. Conclusion](Conclusion#8-conclusion)
 
 **FiscionX is licensed under FISCION LICENSE. By using FiscionX in any project, you agree to its terms and conditions**
