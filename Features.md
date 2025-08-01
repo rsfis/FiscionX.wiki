@@ -6,7 +6,7 @@ FiscionX has powerful modules to help you make your game easily and quickly:
 - 3D model loader Module
    - A powerful module that loads 3D **glb** models with, and uniquely, embedded textures and materials within them, and skeletal animations.
 - Sound Module
-   - This module allows you to play sounds and configure effects, volume and spatial position to create a 3D immersion.
+   - This module allows you to play sounds and configure effects, volume and spatial position to create a 3D immersion. Powered by FMOD
 - UI module
    - Image
       - With this module, you can create 2D textures based on images (either .png or .jpg and other image files suffixes) and render them on the screen, in addition to modify scale, antialising, rotation and other image properties.
