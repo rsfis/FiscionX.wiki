@@ -20,9 +20,9 @@ FiscionX has powerful modules to help you make your game easily and quickly:
 ## 2.2 How does it work?
 FiscionX works using the following libraries:
 - OpenGL for rendering
-- STB IMAGE to image loading and conversion to OpenGL GLuint textures.
+- STB IMAGE for image loading and conversion to OpenGL GLuint textures.
 - FMOD to deal with spatial sound.
-- Havok Physics to create rigidbodies and other physics properties.
+- Havok Physics 2018 engine for collisions, rigidbodies, and dynamics.
 - TinyGLTF to load 3D models and extract its vertices, indices, textures, skeleton and more.
 
 FiscionX is a framework with single header, with no external includes. And other standard C++ libraries are already included, like:
