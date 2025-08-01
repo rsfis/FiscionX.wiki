@@ -15,7 +15,7 @@ FiscionX has powerful modules to help you make your game easily and quickly:
    - Video
       - Allows you to render videos directly on the game window. Perfect for cutscenes or other applications, like splash screens.
    - Physics Module
-      - The FiscionX Physics allow you to create immersion and realism to your game by adding physics to objects. Rigidbodies, Kinectic Bodies, Car systems and etc. Powered by Havok Physics 2018 SDK, which brings to it reliability and performance.
+      - The FiscionX Physics allow you to create immersion and realism to your game by adding physics to objects. Rigidbodies, Kinectic Bodies, Car systems and etc. Powered by Bullet3 Physics, which brings to it reliability and performance.
 
 ## 2.2 How does it work?
 FiscionX works using the following libraries:
