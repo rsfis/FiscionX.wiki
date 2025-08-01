@@ -26,8 +26,7 @@ FiscionX works using the following libraries:
 - TinyGLTF to load 3D models and extract its vertices, indices, textures, skeleton and more.
 
 FiscionX is a framework with single header, with no external includes. And other standard C++ libraries are already included, like:
-- <iostream>, <vector>, <string>, <map>, <functional>, <filesystem>,
-<fstream>, <thread>, <algorithm>, <cmath>, <math.h>
+- iostream, vector, string, map, functional, filesystem, fstream, thread, algorithm, cmath, math.h
 
 ## 2.3 Warnings and advices
 Nothing scary for now. Just use and have fun.
