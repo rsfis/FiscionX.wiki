@@ -62,4 +62,6 @@ The modules are:
   - FiscionX::Physics::Shape
   - FiscionX::Physics::Rigidbody
   - FiscionX::Physics::Vehicle
+- FiscionX::Camera
+- FiscionX::Sound
 - FiscionX::Core
