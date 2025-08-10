@@ -4,7 +4,9 @@ This module allows you to get the user's input, from keyboard to mouse.
 ```cpp
 static bool GetKeyPressed(int key);
 static bool GetKeyReleased(int key);
-static float GetMousePosition();
+static FiscionX::Vector2 GetMousePosition();
+static FiscionX::Vector2 GetMouseDelta();
+static FiscionX::Vector2 GetScrollOffset();
 static bool GetMouseButtonPressed(int button);
 ```
 
