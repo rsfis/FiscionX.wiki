@@ -1,4 +1,4 @@
-# 3. Creating a Window
+# 4. Creating a Window
 Here is a example of a simple window using FiscionX:
 
 ```cpp
