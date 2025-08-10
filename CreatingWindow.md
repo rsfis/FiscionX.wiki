@@ -53,11 +53,13 @@ FiscionX works with the main namespace "FiscionX". You can access the FiscionX m
 The modules are:
 - FiscionX::Vector3
 - FiscionX::Math
+- FiscionX::Input
 - FiscionX::UI
   - FiscionX::UI::Image
   - FiscionX::UI::Text
   - FiscionX::UI::Video
 - FiscionX::Model
+- FiscionX::Light
 - FiscionX::Physics
   - FiscionX::Physics::Shape
   - FiscionX::Physics::Rigidbody
