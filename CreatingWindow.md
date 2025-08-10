@@ -54,12 +54,12 @@ The modules are:
 - FiscionX::Vector3
 - FiscionX::Math
 - FiscionX::UI
-  -- FiscionX::UI::Image
-  -- FiscionX::UI::Text
-  -- FiscionX::UI::Video
+  - FiscionX::UI::Image
+  - FiscionX::UI::Text
+  - FiscionX::UI::Video
 - FiscionX::Model
 - FiscionX::Physics
-  -- FiscionX::Physics::Shape
-  -- FiscionX::Physics::Rigidbody
-  -- FiscionX::Physics::Vehicle
+  - FiscionX::Physics::Shape
+  - FiscionX::Physics::Rigidbody
+  - FiscionX::Physics::Vehicle
 - FiscionX::Core
