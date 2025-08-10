@@ -6,6 +6,7 @@ FiscionX works with the main namespace "FiscionX". You can access the FiscionX m
 Some global static variables are included in FiscionX::Core, which you can change the values or get them, like FiscionX::Camera and its variables (glm::vec3 position, float yaw, float pitch, glm::mat4 front, glm::mat4 left, glm::mat4 up and glm::mat4 right)
 
 ## Functions and Global Variables
+```cpp
 static int SCREEN_WIDTH, SCREEN_HEIGHT; - The screen width and height. Do not alter this variables during the execution time.
 
 static GLuint shaderStatic; - Pre made shader for static models render
@@ -38,3 +39,4 @@ static void Set3DSettings(const unsigned int _SHADOW_WIDTH, const unsigned int _
 static void ClockTick(); - Calculates deltaTime and poll events
 static void SortModels(); - Sort the models order to draw correctly blend meshes
 static void Terminate(); - Terminates the window and closes everything. Also do the garbage collecting.
+```
