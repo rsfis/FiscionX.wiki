@@ -1,5 +1,5 @@
 # FiscionX Docs
-- [1. Introduction](#1-introduction)
+- [1. Introduction](Home#1-introduction)
 - [2. Features and How It Works](2.-Features#2-features-&-how-it-works)
 - [3. Installing](3.-Installing#3-installing)
 - [4. Creating a Window](4.-Creating-A-Window#4-creating-a-window)
