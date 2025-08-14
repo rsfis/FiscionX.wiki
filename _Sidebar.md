@@ -1,4 +1,4 @@
-## FiscionX Docs
+# FiscionX Docs
 - [1. Introduction](#1-introduction)
 - [2. Features and How It Works](2.-Features#2-features-&-how-it-works)
 - [3. Installing](3.-Installing#3-installing)
