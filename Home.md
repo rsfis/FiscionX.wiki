@@ -1,4 +1,4 @@
-# **FiscionX** Documentation
+# FiscionX Documentation
 ## 1. Introduction
 FiscionX is a modern, modular 3D framework built in C++ with OpenGL, designed for high performance, extensibility, and realistic rendering. All dependencies are built into the framework - no external installation required. FiscionX supports 3D glb models (with or without animations), spatial audio with FMOD, images, texts and videos rendering, physics using bullet3, and a math library to help you to create your game.
 
